@@ -1,6 +1,6 @@
 # Protocole agent — v1
 
-Contrat entre l'**extension** (exécuteur) et l'**app** (décideur).
+Contrat entre l'**extension** (exécuteur) et l'**api** (décideur).
 
 > Ces deux briques vivent dans des dépôts séparés. Ce document est donc leur
 > seul point de synchronisation : **toute évolution incompatible incrémente la
@@ -99,6 +99,7 @@ une `action` que les extensions déployées ne savent pas exécuter.
 
 | | Dépôt |
 |---|---|
-| Machine à états, sélection du bouton, quantités, doublons | [`app`](https://github.com/opengrocer/app) |
+| Machine à états, sélection du bouton, quantités, doublons | [`api`](https://github.com/opengrocer/api) |
 | Lecture du DOM, clic, navigation | [`extension`](https://github.com/opengrocer/extension) |
 | Scraping catalogue, parseurs de tickets | [`core`](https://github.com/opengrocer/core) |
+| Interface, composition de la liste | [`website`](https://github.com/opengrocer/website) |

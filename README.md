@@ -13,7 +13,6 @@ Ce que le projet a appris, et pourquoi il est bâti ainsi.
 
 | | |
 |---|---|
-| [`app`](https://github.com/opengrocer/app) | application web et API — décide |
 | [`extension`](https://github.com/opengrocer/extension) | Chrome, Firefox, Edge — exécute |
 | [`core`](https://github.com/opengrocer/core) | scraper et parseurs (Python) |
 | `docs` | ici |
